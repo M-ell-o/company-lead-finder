@@ -1,8 +1,8 @@
 {
- "windowStart": "2026-11-26",
- "windowEnd": "2026-11-28",
+ "windowStart": "2026-11-27",
+ "windowEnd": "2026-11-29",
  "totalFilings": 129,
- "summary": "Window 2026-11-26 to 2026-11-28: 129 Form D filings found; 21 looked like possible operating companies; 21 already processed in earlier runs (skipped); opened 0; 0 new passed filters; 10 rows in file.",
+ "summary": "Window 2026-11-27 to 2026-11-29: 129 Form D filings found; 21 looked like possible operating companies; 21 already processed in earlier runs (skipped); opened 0; 0 new passed filters; 10 rows in file.",
  "rows": [
   {
    "source": "SEC Form D",
