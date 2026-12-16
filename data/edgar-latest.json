@@ -1,8 +1,8 @@
 {
  "windowStart": "2026-12-14",
  "windowEnd": "2026-12-16",
- "totalFilings": 596,
- "summary": "Window 2026-12-14 to 2026-12-16: 596 Form D filings found; 129 looked like possible operating companies; 60 already processed in earlier runs (skipped); opened 69; 27 new passed filters; 49 rows in file.",
+ "totalFilings": 723,
+ "summary": "Window 2026-12-14 to 2026-12-16: 723 Form D filings found; 153 looked like possible operating companies; 129 already processed in earlier runs (skipped); opened 24; 9 new passed filters; 58 rows in file.",
  "rows": [
   {
    "source": "SEC Form D",
@@ -640,6 +640,123 @@
    "why": "Filed SEC Form D on 2026-12-15 (recent fundraising); offering Indefinite, $50,000 sold so far; revenue: No Revenues; Corporation.",
    "fileDate": "2026-12-15",
    "accession": "0001520138-26-000585"
+  },
+  {
+   "source": "SEC Form D",
+   "company": "Advisar, Inc.",
+   "yearFounded": "2025",
+   "teamSize": "",
+   "people": "CHRISTINA JOHNSON (Executive Officer/Director/Promoter)",
+   "location": "Fayetteville, AR",
+   "link": "https://www.sec.gov/Archives/edgar/data/2170122/000217012226000001/",
+   "industry": "Other Technology",
+   "why": "Filed SEC Form D on 2026-12-16 (recent fundraising); offering $750,000, $620,000 sold so far; Corporation.",
+   "fileDate": "2026-12-16",
+   "accession": "0002170122-26-000001"
+  },
+  {
+   "source": "SEC Form D",
+   "company": "Augeo Holdings, Inc.",
+   "yearFounded": "2026",
+   "teamSize": "",
+   "people": "David Kristal (Executive Officer/Director); Bradley Birnberg (Director); Claeton Giordano (Director); Charles de Viel Castel (Director)",
+   "location": "Saint Paul, MN",
+   "link": "https://www.sec.gov/Archives/edgar/data/2169872/000216987226000001/",
+   "industry": "Other Technology",
+   "why": "Filed SEC Form D on 2026-12-16 (recent fundraising); offering $10,000,000, $0 sold so far; Corporation.",
+   "fileDate": "2026-12-16",
+   "accession": "0002169872-26-000001"
+  },
+  {
+   "source": "SEC Form D",
+   "company": "Hedge & Snow Enterprises LLC",
+   "yearFounded": "2026",
+   "teamSize": "",
+   "people": "Charles edward Snow (Executive Officer)",
+   "location": "Beaver, PA",
+   "link": "https://www.sec.gov/Archives/edgar/data/2169858/000216985826000001/",
+   "industry": "Other Technology",
+   "why": "Filed SEC Form D on 2026-12-16 (recent fundraising); offering $25,000, $25,000 sold so far; revenue: No Revenues; Limited Liability Company.",
+   "fileDate": "2026-12-16",
+   "accession": "0002169858-26-000001"
+  },
+  {
+   "source": "SEC Form D",
+   "company": "Interactive Media Inc",
+   "yearFounded": "2026",
+   "teamSize": "",
+   "people": "Stig Edvin Yonas Tewolde Berhane (Executive Officer/Director/Promoter); James Olivier Till Lockowandt (Executive Officer/Director/Promoter)",
+   "location": "San Francisco, CA",
+   "link": "https://www.sec.gov/Archives/edgar/data/2167701/000216770126000001/",
+   "industry": "Computers",
+   "why": "Filed SEC Form D on 2026-12-16 (recent fundraising); offering $289,703, $289,703 sold so far; Corporation.",
+   "fileDate": "2026-12-16",
+   "accession": "0002167701-26-000001"
+  },
+  {
+   "source": "SEC Form D",
+   "company": "Untrivial, Inc.",
+   "yearFounded": "2026",
+   "teamSize": "",
+   "people": "Prateek Karnal (Executive Officer/Director)",
+   "location": "Lewes, DE",
+   "link": "https://www.sec.gov/Archives/edgar/data/2167049/000216704926000001/",
+   "industry": "Other Technology",
+   "why": "Filed SEC Form D on 2026-12-16 (recent fundraising); offering Indefinite, $282,525 sold so far; Corporation.",
+   "fileDate": "2026-12-16",
+   "accession": "0002167049-26-000001"
+  },
+  {
+   "source": "SEC Form D",
+   "company": "Tinfoil, Inc.",
+   "yearFounded": "2023",
+   "teamSize": "",
+   "people": "Tanya Verma (Executive Officer/Director); Alexandre Servan-Schreiber (Executive Officer/Director); Jules Guillaume Jacques B?nony Drean (Executive Officer/Director)",
+   "location": "San Francisco, CA",
+   "link": "https://www.sec.gov/Archives/edgar/data/2165334/000216533426000001/",
+   "industry": "Computers",
+   "why": "Filed SEC Form D on 2026-12-16 (recent fundraising); offering Indefinite, $12,480,000 sold so far; Corporation.",
+   "fileDate": "2026-12-16",
+   "accession": "0002165334-26-000001"
+  },
+  {
+   "source": "SEC Form D",
+   "company": "Permit Beacon Inc.",
+   "yearFounded": "2025",
+   "teamSize": "",
+   "people": "David Velasquez (Executive Officer/Director/Promoter)",
+   "location": "Tampa, FL",
+   "link": "https://www.sec.gov/Archives/edgar/data/2114503/000211450326000002/",
+   "industry": "Other Technology",
+   "why": "Filed SEC Form D on 2026-12-16 (recent fundraising); offering $200,000, $200,000 sold so far; Corporation.",
+   "fileDate": "2026-12-16",
+   "accession": "0002114503-26-000002"
+  },
+  {
+   "source": "SEC Form D",
+   "company": "Andersen Aggregator LLC",
+   "yearFounded": "2025",
+   "teamSize": "",
+   "people": "William Deckelman (Executive Officer); Peter Crocco (Director); Joseph P. Karczewski (Director); Daniel DePaoli (Executive Officer); Neal Livingston (Executive Officer); Mark L. Vorsatz (Executive Officer/Director)",
+   "location": "San Francisco, CA",
+   "link": "https://www.sec.gov/Archives/edgar/data/2084381/000208438126000002/",
+   "industry": "Business Services",
+   "why": "Filed SEC Form D on 2026-12-16 (recent fundraising); offering Indefinite, $0 sold so far; Limited Liability Company.",
+   "fileDate": "2026-12-16",
+   "accession": "0002084381-26-000002"
+  },
+  {
+   "source": "SEC Form D",
+   "company": "Petfive Brands Global Holding Inc.",
+   "yearFounded": "2023",
+   "teamSize": "",
+   "people": "Pedro Bastos (Executive Officer/Director); Andre Santos (Executive Officer); Marcos Jorge Leon (Director); Jose Alejandro Perez Carballo (Executive Officer/Director); Jose Canto (Director); Fernando Nido (Executive Officer/Director)",
+   "location": "Miami, FL",
+   "link": "https://www.sec.gov/Archives/edgar/data/2014531/000201453126000004/",
+   "industry": "Other",
+   "why": "Filed SEC Form D on 2026-12-16 (recent fundraising); offering $9,999,636, $9,999,636 sold so far; Corporation.",
+   "fileDate": "2026-12-16",
+   "accession": "0002014531-26-000004"
   }
  ]
 }
