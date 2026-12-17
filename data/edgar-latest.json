@@ -1,8 +1,8 @@
 {
  "windowStart": "2026-12-15",
  "windowEnd": "2026-12-17",
- "totalFilings": 638,
- "summary": "Window 2026-12-15 to 2026-12-17: 638 Form D filings found; 133 looked like possible operating companies; 126 already processed in earlier runs (skipped); opened 7; 6 new passed filters; 58 rows in file.",
+ "totalFilings": 680,
+ "summary": "Window 2026-12-15 to 2026-12-17: 680 Form D filings found; 148 looked like possible operating companies; 133 already processed in earlier runs (skipped); opened 15; 10 new passed filters; 68 rows in file.",
  "rows": [
   {
    "source": "SEC Form D",
@@ -757,6 +757,136 @@
    "why": "Filed SEC Form D on 2026-12-16 (recent fundraising); offering $1,000,000, $400,600 sold so far; Corporation.",
    "fileDate": "2026-12-16",
    "accession": "0001962568-26-000002"
+  },
+  {
+   "source": "SEC Form D",
+   "company": "Deployment Company, Inc",
+   "yearFounded": "2026",
+   "teamSize": "",
+   "people": "Rohan Pai (Executive Officer); Steven Veshkini (Executive Officer)",
+   "location": "Cupertino, CA",
+   "link": "https://www.sec.gov/Archives/edgar/data/2170770/000217077026000001/",
+   "industry": "Computers",
+   "why": "Filed SEC Form D on 2026-12-17 (recent fundraising); offering $500,000, $100,000 sold so far; revenue: $1 - $1,000,000; Corporation.",
+   "fileDate": "2026-12-17",
+   "accession": "0002170770-26-000001"
+  },
+  {
+   "source": "SEC Form D",
+   "company": "StringBee Inc.",
+   "yearFounded": "2026",
+   "teamSize": "",
+   "people": "Frank Albert Wittkampf (Executive Officer/Director)",
+   "location": "Belmont, CA",
+   "link": "https://www.sec.gov/Archives/edgar/data/2170631/000217063126000001/",
+   "industry": "Other Technology",
+   "why": "Filed SEC Form D on 2026-12-17 (recent fundraising); offering $1,000,000, $750,000 sold so far; Corporation.",
+   "fileDate": "2026-12-17",
+   "accession": "0002170631-26-000001"
+  },
+  {
+   "source": "SEC Form D",
+   "company": "Brisas Brands LLC",
+   "yearFounded": "2022",
+   "teamSize": "",
+   "people": "Cameron Stephen Anthony Chung (Executive Officer); David Orozco (Executive Officer)",
+   "location": "Elizabeth, NJ",
+   "link": "https://www.sec.gov/Archives/edgar/data/2170256/000217025626000001/",
+   "industry": "Other",
+   "why": "Filed SEC Form D on 2026-12-17 (recent fundraising); offering $100,000, $100,000 sold so far; Limited Liability Company.",
+   "fileDate": "2026-12-17",
+   "accession": "0002170256-26-000001"
+  },
+  {
+   "source": "SEC Form D",
+   "company": "CSV Rythm Health II LLC",
+   "yearFounded": "2026",
+   "teamSize": "",
+   "people": "Vasudev Kulkarni (Executive Officer)",
+   "location": "New York, NY",
+   "link": "https://www.sec.gov/Archives/edgar/data/2170188/000217018826000001/",
+   "industry": "Other",
+   "why": "Filed SEC Form D on 2026-12-17 (recent fundraising); offering $6,000,000, $6,000,000 sold so far; Limited Liability Company.",
+   "fileDate": "2026-12-17",
+   "accession": "0002170188-26-000001"
+  },
+  {
+   "source": "SEC Form D",
+   "company": "SmarterX, Inc.",
+   "yearFounded": "2026",
+   "teamSize": "",
+   "people": "Paul Leonard Roetzer (Executive Officer)",
+   "location": "Cleveland, OH",
+   "link": "https://www.sec.gov/Archives/edgar/data/2168843/000216884326000001/",
+   "industry": "Other Technology",
+   "why": "Filed SEC Form D on 2026-12-17 (recent fundraising); offering Indefinite, $0 sold so far; Corporation.",
+   "fileDate": "2026-12-17",
+   "accession": "0002168843-26-000001"
+  },
+  {
+   "source": "SEC Form D",
+   "company": "Silverside AI LLC",
+   "yearFounded": "2024",
+   "teamSize": "",
+   "people": "Andrew O'Dell (Executive Officer/Director); Paulo Jorge Caldas Pereira Jr. (Executive Officer/Director)",
+   "location": "San Francisco, CA",
+   "link": "https://www.sec.gov/Archives/edgar/data/2167175/000216717526000001/",
+   "industry": "Other",
+   "why": "Filed SEC Form D on 2026-12-17 (recent fundraising); offering $3,000,000, $1,555,000 sold so far; Limited Liability Company.",
+   "fileDate": "2026-12-17",
+   "accession": "0002167175-26-000001"
+  },
+  {
+   "source": "SEC Form D",
+   "company": "Power Elements, Inc.",
+   "yearFounded": "2026",
+   "teamSize": "",
+   "people": "Raymond Power (Executive Officer/Director); Curt McClellan (Executive Officer)",
+   "location": "East Sussex",
+   "link": "https://www.sec.gov/Archives/edgar/data/2163246/000216324626000002/",
+   "industry": "Other",
+   "why": "Filed SEC Form D on 2026-12-17 (recent fundraising); offering $10,500,000, $2,000,002 sold so far; Corporation.",
+   "fileDate": "2026-12-17",
+   "accession": "0002163246-26-000002"
+  },
+  {
+   "source": "SEC Form D",
+   "company": "Ocean Orthopedics, Inc.",
+   "yearFounded": "2024",
+   "teamSize": "",
+   "people": "Thomas Gamache (Executive Officer/Director)",
+   "location": "Westport, MA",
+   "link": "https://www.sec.gov/Archives/edgar/data/2049431/000204943126000001/",
+   "industry": "Other Technology",
+   "why": "Filed SEC Form D on 2026-12-17 (recent fundraising); offering $5,500,000, $275,000 sold so far; Corporation.",
+   "fileDate": "2026-12-17",
+   "accession": "0002049431-26-000001"
+  },
+  {
+   "source": "SEC Form D",
+   "company": "RMX INDUSTRIES, INC.",
+   "yearFounded": "2022",
+   "teamSize": "",
+   "people": "Michael Chermak (Executive Officer/Director); Karl Kit (Executive Officer/Director); Amit Shrestha (Executive Officer); Maxwell Kit (Executive Officer); M. Steven Kirchof (Director); Ian Subel (Director)",
+   "location": "Dallas, TX",
+   "link": "https://www.sec.gov/Archives/edgar/data/1970743/000197074326000007/",
+   "industry": "Other Technology",
+   "why": "Filed SEC Form D on 2026-12-17 (recent fundraising); offering $180,000, $180,000 sold so far; Corporation.",
+   "fileDate": "2026-12-17",
+   "accession": "0001970743-26-000007"
+  },
+  {
+   "source": "SEC Form D",
+   "company": "RMX INDUSTRIES, INC.",
+   "yearFounded": "2022",
+   "teamSize": "",
+   "people": "Michael Chermak (Executive Officer/Director); Karl Kit (Executive Officer/Director); Amit Shrestha (Executive Officer); Maxwell Kit (Executive Officer); M. Steven Kirchof (Director); Ian Subel (Director)",
+   "location": "Dallas, TX",
+   "link": "https://www.sec.gov/Archives/edgar/data/1970743/000197074326000006/",
+   "industry": "Other Technology",
+   "why": "Filed SEC Form D on 2026-12-17 (recent fundraising); offering $172,500, $172,500 sold so far; Corporation.",
+   "fileDate": "2026-12-17",
+   "accession": "0001970743-26-000006"
   }
  ]
 }
