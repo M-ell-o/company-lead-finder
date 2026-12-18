@@ -1,8 +1,8 @@
 {
  "windowStart": "2026-12-16",
  "windowEnd": "2026-12-18",
- "totalFilings": 715,
- "summary": "Window 2026-12-16 to 2026-12-18: 715 Form D filings found; 141 looked like possible operating companies; 133 already processed in earlier runs (skipped); opened 8; 3 new passed filters; 62 rows in file.",
+ "totalFilings": 735,
+ "summary": "Window 2026-12-16 to 2026-12-18: 735 Form D filings found; 150 looked like possible operating companies; 141 already processed in earlier runs (skipped); opened 9; 6 new passed filters; 68 rows in file.",
  "rows": [
   {
    "source": "SEC Form D",
@@ -809,6 +809,84 @@
    "why": "Filed SEC Form D on 2026-12-17 (recent fundraising); offering $2,000,000, $1,025,000 sold so far; Corporation.",
    "fileDate": "2026-12-17",
    "accession": "0001437749-26-040183"
+  },
+  {
+   "source": "SEC Form D",
+   "company": "Maine Hospitality Collective LLC",
+   "yearFounded": "2026",
+   "teamSize": "",
+   "people": "Michael Ketchen (Executive Officer); Hannah Ketchen (Executive Officer); Mathew Hitchcock (Executive Officer)",
+   "location": "Salem, NH",
+   "link": "https://www.sec.gov/Archives/edgar/data/2171113/000217111326000001/",
+   "industry": "Other",
+   "why": "Filed SEC Form D on 2026-12-18 (recent fundraising); offering $3,680,000, $0 sold so far; revenue: No Revenues; Limited Liability Company.",
+   "fileDate": "2026-12-18",
+   "accession": "0002171113-26-000001"
+  },
+  {
+   "source": "SEC Form D",
+   "company": "nudaLabs, LLC",
+   "yearFounded": "2025",
+   "teamSize": "",
+   "people": "Nicholas Tenney Ogle (Executive Officer); Chanika Arlene Ogle (Executive Officer); Mildred Cecelia Murphy Clifton (Executive Officer)",
+   "location": "Bentonville, AR",
+   "link": "https://www.sec.gov/Archives/edgar/data/2171093/000217109326000001/",
+   "industry": "Other Health Care",
+   "why": "Filed SEC Form D on 2026-12-18 (recent fundraising); offering $1,000,000, $150,000 sold so far; revenue: $1 - $1,000,000; Limited Liability Company.",
+   "fileDate": "2026-12-18",
+   "accession": "0002171093-26-000001"
+  },
+  {
+   "source": "SEC Form D",
+   "company": "PulsePoint Gulf ASC, LLC",
+   "yearFounded": "2026",
+   "teamSize": "",
+   "people": "Kevin Joseph Connor (Executive Officer/Promoter); PulsePoint EP, LLC (Promoter)",
+   "location": "Tampa, FL",
+   "link": "https://www.sec.gov/Archives/edgar/data/2171081/000217108126000001/",
+   "industry": "Other Health Care",
+   "why": "Filed SEC Form D on 2026-12-18 (recent fundraising); offering $3,988,000, $0 sold so far; Limited Liability Company.",
+   "fileDate": "2026-12-18",
+   "accession": "0002171081-26-000001"
+  },
+  {
+   "source": "SEC Form D",
+   "company": "Pageport Inc.",
+   "yearFounded": "2023",
+   "teamSize": "",
+   "people": "Thomas Clawson (Executive Officer/Director/Promoter); Maxwell Metcalf (Executive Officer/Director/Promoter); Cash Allred (Director); Barrett Edington (Director)",
+   "location": "Lehi, UT",
+   "link": "https://www.sec.gov/Archives/edgar/data/2170416/000217041626000001/",
+   "industry": "Other Technology",
+   "why": "Filed SEC Form D on 2026-12-18 (recent fundraising); offering $26,692,500, $24,067,500 sold so far; Corporation.",
+   "fileDate": "2026-12-18",
+   "accession": "0002170416-26-000001"
+  },
+  {
+   "source": "SEC Form D",
+   "company": "CUgentic Corp",
+   "yearFounded": "2026",
+   "teamSize": "",
+   "people": "Brian McNutt (Director); Paul Fiore (Director)",
+   "location": "Danville, CA",
+   "link": "https://www.sec.gov/Archives/edgar/data/2168826/000216882626000001/",
+   "industry": "Other Technology",
+   "why": "Filed SEC Form D on 2026-12-18 (recent fundraising); offering $250,000, $25,000 sold so far; revenue: No Revenues; Corporation.",
+   "fileDate": "2026-12-18",
+   "accession": "0002168826-26-000001"
+  },
+  {
+   "source": "SEC Form D",
+   "company": "Rythm Health, Inc.",
+   "yearFounded": "2024",
+   "teamSize": "",
+   "people": "Robert Wade (Executive Officer/Director/Promoter); Dacri Burdan (Executive Officer/Director/Promoter); Andrew Goletka (Director); Patrick Gibson Daniel (Director)",
+   "location": "San Francisco, CA",
+   "link": "https://www.sec.gov/Archives/edgar/data/2069950/000112329226001703/",
+   "industry": "Other Health Care",
+   "why": "Filed SEC Form D on 2026-12-18 (recent fundraising); offering $61,612,372, $61,612,372 sold so far; Corporation.",
+   "fileDate": "2026-12-18",
+   "accession": "0001123292-26-001703"
   }
  ]
 }
