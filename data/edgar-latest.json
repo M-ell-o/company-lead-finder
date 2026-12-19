@@ -2,7 +2,7 @@
  "windowStart": "2026-12-17",
  "windowEnd": "2026-12-19",
  "totalFilings": 722,
- "summary": "Window 2026-12-17 to 2026-12-19: 722 Form D filings found; 151 looked like possible operating companies; 144 already processed in earlier runs (skipped); opened 7; 4 new passed filters; 66 rows in file.",
+ "summary": "Window 2026-12-17 to 2026-12-19: 722 Form D filings found; 151 looked like possible operating companies; 151 already processed in earlier runs (skipped); opened 0; 0 new passed filters; 66 rows in file.",
  "rows": [
   {
    "source": "SEC Form D",
