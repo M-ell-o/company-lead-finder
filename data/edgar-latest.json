@@ -1,8 +1,8 @@
 {
- "windowStart": "2026-12-20",
- "windowEnd": "2026-12-22",
+ "windowStart": "2026-12-21",
+ "windowEnd": "2026-12-23",
  "totalFilings": 645,
- "summary": "Window 2026-12-20 to 2026-12-22: 645 Form D filings found; 122 looked like possible operating companies; 73 already processed in earlier runs (skipped); opened 49; 18 new passed filters; 58 rows in file.",
+ "summary": "Window 2026-12-21 to 2026-12-23: 645 Form D filings found; 145 looked like possible operating companies; 138 already processed in earlier runs (skipped); opened 7; 1 new passed filters; 59 rows in file.",
  "rows": [
   {
    "source": "SEC Form D",
@@ -757,6 +757,19 @@
    "why": "Filed SEC Form D on 2026-12-22 (recent fundraising); offering $15,000,000, $40,000 sold so far; Limited Liability Company.",
    "fileDate": "2026-12-22",
    "accession": "0001901423-26-000005"
+  },
+  {
+   "source": "SEC Form D",
+   "company": "AmenTech Inc.",
+   "yearFounded": "2025",
+   "teamSize": "",
+   "people": "Ziyi Wang (Executive Officer/Director)",
+   "location": "Riverside, CA",
+   "link": "https://www.sec.gov/Archives/edgar/data/2146937/000092963826004772/",
+   "industry": "Other Technology",
+   "why": "Filed SEC Form D on 2026-12-22 (recent fundraising); offering Indefinite, $0 sold so far; Corporation.",
+   "fileDate": "2026-12-22",
+   "accession": "0000929638-26-004772"
   }
  ]
 }
