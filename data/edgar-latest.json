@@ -2,7 +2,7 @@
  "windowStart": "2026-12-21",
  "windowEnd": "2026-12-23",
  "totalFilings": 645,
- "summary": "Window 2026-12-21 to 2026-12-23: 645 Form D filings found; 145 looked like possible operating companies; 138 already processed in earlier runs (skipped); opened 7; 1 new passed filters; 59 rows in file.",
+ "summary": "Window 2026-12-21 to 2026-12-23: 645 Form D filings found; 142 looked like possible operating companies; 132 already processed in earlier runs (skipped); opened 10; 8 new passed filters; 67 rows in file.",
  "rows": [
   {
    "source": "SEC Form D",
@@ -770,6 +770,110 @@
    "why": "Filed SEC Form D on 2026-12-22 (recent fundraising); offering Indefinite, $0 sold so far; Corporation.",
    "fileDate": "2026-12-22",
    "accession": "0000929638-26-004772"
+  },
+  {
+   "source": "SEC Form D",
+   "company": "Buddy's Holdings LLC",
+   "yearFounded": "2022",
+   "teamSize": "",
+   "people": "Oscar William Jenkins (Executive Officer/Director/Promoter)",
+   "location": "Lake Ozark, MO",
+   "link": "https://www.sec.gov/Archives/edgar/data/2171764/000217176426000001/",
+   "industry": "Lodging and Conventions",
+   "why": "Filed SEC Form D on 2026-12-23 (recent fundraising); offering $500,000, $0 sold so far; revenue: $1 - $1,000,000; Limited Liability Company.",
+   "fileDate": "2026-12-23",
+   "accession": "0002171764-26-000001"
+  },
+  {
+   "source": "SEC Form D",
+   "company": "Springphy AI, Inc.",
+   "yearFounded": "2026",
+   "teamSize": "",
+   "people": "LI (Executive Officer/Director)",
+   "location": "Orange, CT",
+   "link": "https://www.sec.gov/Archives/edgar/data/2171700/000217170026000001/",
+   "industry": "Other Technology",
+   "why": "Filed SEC Form D on 2026-12-23 (recent fundraising); offering $5,000,000, $200,000 sold so far; Corporation.",
+   "fileDate": "2026-12-23",
+   "accession": "0002171700-26-000001"
+  },
+  {
+   "source": "SEC Form D",
+   "company": "Drop Shot Divas LLC",
+   "yearFounded": "2026",
+   "teamSize": "",
+   "people": "Betsy Leighton (Executive Officer)",
+   "location": "Denver, CO",
+   "link": "https://www.sec.gov/Archives/edgar/data/2171599/000217159926000001/",
+   "industry": "Other",
+   "why": "Filed SEC Form D on 2026-12-23 (recent fundraising); offering $350,000, $175,000 sold so far; revenue: No Revenues; Limited Liability Company.",
+   "fileDate": "2026-12-23",
+   "accession": "0002171599-26-000001"
+  },
+  {
+   "source": "SEC Form D",
+   "company": "Point01 Biosciences Inc.",
+   "yearFounded": "2025",
+   "teamSize": "",
+   "people": "Friedrich Leopold Ackermann (Executive Officer/Director/Promoter); Daniel Sebastian von Janowski (Executive Officer/Director/Promoter)",
+   "location": "Houston, TX",
+   "link": "https://www.sec.gov/Archives/edgar/data/2171384/000217138426000001/",
+   "industry": "Other Health Care",
+   "why": "Filed SEC Form D on 2026-12-23 (recent fundraising); offering $230,000, $230,000 sold so far; Corporation.",
+   "fileDate": "2026-12-23",
+   "accession": "0002171384-26-000001"
+  },
+  {
+   "source": "SEC Form D",
+   "company": "Hadden Cybernetics Inc.",
+   "yearFounded": "2026",
+   "teamSize": "",
+   "people": "Aleksandr Bogatirev (Executive Officer/Director/Promoter)",
+   "location": "Everett, WA",
+   "link": "https://www.sec.gov/Archives/edgar/data/2171251/000217125126000001/",
+   "industry": "Other Technology",
+   "why": "Filed SEC Form D on 2026-12-23 (recent fundraising); offering $250,000, $5,000 sold so far; Corporation.",
+   "fileDate": "2026-12-23",
+   "accession": "0002171251-26-000001"
+  },
+  {
+   "source": "SEC Form D",
+   "company": "Marmalade Industries Inc.",
+   "yearFounded": "2026",
+   "teamSize": "",
+   "people": "Eric David Cittadine (Executive Officer/Director); Luca Baruch D'Entrone (Executive Officer/Director)",
+   "location": "San Francisco, CA",
+   "link": "https://www.sec.gov/Archives/edgar/data/2169830/000216983026000002/",
+   "industry": "Manufacturing",
+   "why": "Filed SEC Form D on 2026-12-23 (recent fundraising); offering $500,000, $500,000 sold so far; revenue: No Revenues; Corporation.",
+   "fileDate": "2026-12-23",
+   "accession": "0002169830-26-000002"
+  },
+  {
+   "source": "SEC Form D",
+   "company": "Marmalade Industries Inc.",
+   "yearFounded": "2026",
+   "teamSize": "",
+   "people": "Eric David Cittadine (Executive Officer/Director); Luca Baruch D'Entrone (Executive Officer/Director)",
+   "location": "San Francisco, CA",
+   "link": "https://www.sec.gov/Archives/edgar/data/2169830/000216983026000001/",
+   "industry": "Manufacturing",
+   "why": "Filed SEC Form D on 2026-12-23 (recent fundraising); offering Indefinite, $45,000 sold so far; revenue: No Revenues; Corporation.",
+   "fileDate": "2026-12-23",
+   "accession": "0002169830-26-000001"
+  },
+  {
+   "source": "SEC Form D",
+   "company": "Proof of Act Co",
+   "yearFounded": "2025",
+   "teamSize": "",
+   "people": "Charles Nicas (Executive Officer/Director/Promoter)",
+   "location": "Brooklyn, NY",
+   "link": "https://www.sec.gov/Archives/edgar/data/2105373/000210537326000004/",
+   "industry": "Other Technology",
+   "why": "Filed SEC Form D on 2026-12-23 (recent fundraising); offering Indefinite, $40,000 sold so far; revenue: No Revenues; Corporation.",
+   "fileDate": "2026-12-23",
+   "accession": "0002105373-26-000004"
   }
  ]
 }
