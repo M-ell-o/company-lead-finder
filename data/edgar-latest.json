@@ -1,8 +1,8 @@
 {
- "windowStart": "2026-12-26",
- "windowEnd": "2026-12-28",
- "totalFilings": 325,
- "summary": "Window 2026-12-26 to 2026-12-28: 325 Form D filings found; 118 looked like possible operating companies; 0 already processed in earlier runs (skipped); opened 118; 50 new passed filters; 50 rows in file.",
+ "windowStart": "2026-12-27",
+ "windowEnd": "2026-12-29",
+ "totalFilings": 337,
+ "summary": "Window 2026-12-27 to 2026-12-29: 337 Form D filings found; 120 looked like possible operating companies; 118 already processed in earlier runs (skipped); opened 2; 1 new passed filters; 51 rows in file.",
  "rows": [
   {
    "source": "SEC Form D",
@@ -653,6 +653,19 @@
    "why": "Filed SEC Form D on 2026-12-28 (recent fundraising); offering $381,253,714, $381,253,714 sold so far; Limited Liability Company.",
    "fileDate": "2026-12-28",
    "accession": "0001104659-26-141018"
+  },
+  {
+   "source": "SEC Form D",
+   "company": "IH Myrtle Beach Hospitality, LLC",
+   "yearFounded": "2022",
+   "teamSize": "",
+   "people": "Julian Macqueen (Executive Officer/Director/Promoter); Stewart Brooks Moore (Executive Officer/Director/Promoter); Tedrick Ent (Executive Officer/Director/Promoter)",
+   "location": "Gulf Breeze, FL",
+   "link": "https://www.sec.gov/Archives/edgar/data/2171972/000217197226000003/",
+   "industry": "Lodging and Conventions",
+   "why": "Filed SEC Form D on 2026-12-28 (recent fundraising); offering $50,200,000, $0 sold so far; Limited Liability Company.",
+   "fileDate": "2026-12-28",
+   "accession": "0002171972-26-000003"
   }
  ]
 }
