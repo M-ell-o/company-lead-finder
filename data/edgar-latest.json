@@ -1,8 +1,8 @@
 {
- "windowStart": "2026-12-27",
- "windowEnd": "2026-12-29",
- "totalFilings": 580,
- "summary": "Window 2026-12-27 to 2026-12-29: 580 Form D filings found; 176 looked like possible operating companies; 120 already processed in earlier runs (skipped); opened 56; 30 new passed filters; 81 rows in file.",
+ "windowStart": "2026-12-28",
+ "windowEnd": "2026-12-30",
+ "totalFilings": 673,
+ "summary": "Window 2026-12-28 to 2026-12-30: 673 Form D filings found; 198 looked like possible operating companies; 176 already processed in earlier runs (skipped); opened 22; 8 new passed filters; 89 rows in file.",
  "rows": [
   {
    "source": "SEC Form D",
@@ -1056,6 +1056,110 @@
    "why": "Filed SEC Form D on 2026-12-29 (recent fundraising); offering $660,000,000, $0 sold so far; revenue: No Revenues; Corporation.",
    "fileDate": "2026-12-29",
    "accession": "0001997772-26-000005"
+  },
+  {
+   "source": "SEC Form D",
+   "company": "Integrated Medical Professionals Advancing Cardiovascular Treatment, LLC",
+   "yearFounded": "2026",
+   "teamSize": "",
+   "people": "MAULIK SHAH (Executive Officer/Director)",
+   "location": "Scottsdale, AZ",
+   "link": "https://www.sec.gov/Archives/edgar/data/2172366/000217236626000001/",
+   "industry": "Other Health Care",
+   "why": "Filed SEC Form D on 2026-12-29 (recent fundraising); offering $75,000, $0 sold so far; Limited Liability Company.",
+   "fileDate": "2026-12-29",
+   "accession": "0002172366-26-000001"
+  },
+  {
+   "source": "SEC Form D",
+   "company": "Deep Light Vision, Inc",
+   "yearFounded": "2026",
+   "teamSize": "",
+   "people": "Anders Sjogren (Executive Officer); Per Johan Kroll (Executive Officer/Director/Promoter); Stefan Kroll (Executive Officer/Director); Alan Harris (Director); Johannes Swartling (Director); Amit Krishnatry (Director)",
+   "location": "Cary, NC",
+   "link": "https://www.sec.gov/Archives/edgar/data/2171702/000217170226000001/",
+   "industry": "Other Health Care",
+   "why": "Filed SEC Form D on 2026-12-29 (recent fundraising); offering $871,545, $871,545 sold so far; Corporation.",
+   "fileDate": "2026-12-29",
+   "accession": "0002171702-26-000001"
+  },
+  {
+   "source": "SEC Form D",
+   "company": "General Intelligence Systems, Inc.",
+   "yearFounded": "2026",
+   "teamSize": "",
+   "people": "Jose Torres (Executive Officer/Director/Promoter)",
+   "location": "Seattle, WA",
+   "link": "https://www.sec.gov/Archives/edgar/data/2171614/000217161426000001/",
+   "industry": "Other Technology",
+   "why": "Filed SEC Form D on 2026-12-29 (recent fundraising); offering $1,000,000, $50,000 sold so far; Corporation.",
+   "fileDate": "2026-12-29",
+   "accession": "0002171614-26-000001"
+  },
+  {
+   "source": "SEC Form D",
+   "company": "BEASE INC.",
+   "yearFounded": "2025",
+   "teamSize": "",
+   "people": "Elias Louis Alexander DELSAUX (Executive Officer/Director/Promoter)",
+   "location": "Austin, TX",
+   "link": "https://www.sec.gov/Archives/edgar/data/2171430/000217143026000001/",
+   "industry": "Other Technology",
+   "why": "Filed SEC Form D on 2026-12-29 (recent fundraising); offering $280,000, $56,000 sold so far; revenue: No Revenues; Corporation.",
+   "fileDate": "2026-12-29",
+   "accession": "0002171430-26-000001"
+  },
+  {
+   "source": "SEC Form D",
+   "company": "Early Bird Farm & Mill LLC",
+   "yearFounded": "2024",
+   "teamSize": "",
+   "people": "Drew Charland Speroni (Executive Officer)",
+   "location": "Wilseyville, CA",
+   "link": "https://www.sec.gov/Archives/edgar/data/2170764/000217076426000001/",
+   "industry": "Agriculture",
+   "why": "Filed SEC Form D on 2026-12-29 (recent fundraising); offering $200,000, $53,000 sold so far; revenue: $1 - $1,000,000; Limited Liability Company.",
+   "fileDate": "2026-12-29",
+   "accession": "0002170764-26-000001"
+  },
+  {
+   "source": "SEC Form D",
+   "company": "Verros Robotics, Inc.",
+   "yearFounded": "2026",
+   "teamSize": "",
+   "people": "Chiming Wang (Executive Officer/Director); Tarun Malarvasan (Executive Officer/Director)",
+   "location": "Frederick, MD",
+   "link": "https://www.sec.gov/Archives/edgar/data/2169020/000216902026000001/",
+   "industry": "Other Technology",
+   "why": "Filed SEC Form D on 2026-12-29 (recent fundraising); offering $1,500,000, $872,500 sold so far; Corporation.",
+   "fileDate": "2026-12-29",
+   "accession": "0002169020-26-000001"
+  },
+  {
+   "source": "SEC Form D",
+   "company": "EmpathEQ Inc.",
+   "yearFounded": "2025",
+   "teamSize": "",
+   "people": "Alex von Rosenberg (Executive Officer/Director); Jon Monahan (Executive Officer); Lucas Consoli (Executive Officer)",
+   "location": "Covington, KY",
+   "link": "https://www.sec.gov/Archives/edgar/data/2130624/000213062426000001/",
+   "industry": "Other Technology",
+   "why": "Filed SEC Form D on 2026-12-29 (recent fundraising); offering $1,000,000, $65,000 sold so far; Corporation.",
+   "fileDate": "2026-12-29",
+   "accession": "0002130624-26-000001"
+  },
+  {
+   "source": "SEC Form D",
+   "company": "Praetorian Bio Inc.",
+   "yearFounded": "2024",
+   "teamSize": "",
+   "people": "Armando Cuesta Diaz (Executive Officer/Director/Promoter); Francisco Leon Prieto (Executive Officer/Director/Promoter); Ivo Ploemen (Promoter); Dinja Oosterhoff (Promoter)",
+   "location": "Potomac, MD",
+   "link": "https://www.sec.gov/Archives/edgar/data/2031093/000203109326000004/",
+   "industry": "Biotechnology",
+   "why": "Filed SEC Form D on 2026-12-29 (recent fundraising); offering $970,000, $970,000 sold so far; revenue: No Revenues; Corporation.",
+   "fileDate": "2026-12-29",
+   "accession": "0002031093-26-000004"
   }
  ]
 }
