@@ -1,8 +1,8 @@
 {
  "windowStart": "2026-12-28",
  "windowEnd": "2026-12-30",
- "totalFilings": 673,
- "summary": "Window 2026-12-28 to 2026-12-30: 673 Form D filings found; 198 looked like possible operating companies; 176 already processed in earlier runs (skipped); opened 22; 8 new passed filters; 89 rows in file.",
+ "totalFilings": 725,
+ "summary": "Window 2026-12-28 to 2026-12-30: 725 Form D filings found; 209 looked like possible operating companies; 198 already processed in earlier runs (skipped); opened 11; 4 new passed filters; 93 rows in file.",
  "rows": [
   {
    "source": "SEC Form D",
@@ -1160,6 +1160,58 @@
    "why": "Filed SEC Form D on 2026-12-29 (recent fundraising); offering $970,000, $970,000 sold so far; revenue: No Revenues; Corporation.",
    "fileDate": "2026-12-29",
    "accession": "0002031093-26-000004"
+  },
+  {
+   "source": "SEC Form D",
+   "company": "Mochi Love, Inc.",
+   "yearFounded": "2026",
+   "teamSize": "",
+   "people": "William Johnston Miller (Executive Officer/Promoter); Brandie Genibrel Miller (Executive Officer/Director/Promoter)",
+   "location": "San Francisco, CA",
+   "link": "https://www.sec.gov/Archives/edgar/data/2172479/000217247926000001/",
+   "industry": "Other",
+   "why": "Filed SEC Form D on 2026-12-30 (recent fundraising); offering $1,500,000, $832,500 sold so far; Corporation.",
+   "fileDate": "2026-12-30",
+   "accession": "0002172479-26-000001"
+  },
+  {
+   "source": "SEC Form D",
+   "company": "WF Performance Beverages LLC",
+   "yearFounded": "2025",
+   "teamSize": "",
+   "people": "James Glyn Williams (Executive Officer/Director/Promoter); Shan Umer (Executive Officer/Director/Promoter)",
+   "location": "Torrance, CA",
+   "link": "https://www.sec.gov/Archives/edgar/data/2172202/000217220226000001/",
+   "industry": "Other",
+   "why": "Filed SEC Form D on 2026-12-30 (recent fundraising); offering $3,212,000, $3,212,000 sold so far; Limited Liability Company.",
+   "fileDate": "2026-12-30",
+   "accession": "0002172202-26-000001"
+  },
+  {
+   "source": "SEC Form D",
+   "company": "TruLine Labs Inc.",
+   "yearFounded": "2026",
+   "teamSize": "",
+   "people": "Bam Azizi (Director); Bijan Shahrokhi (Executive Officer)",
+   "location": "San Francisco, CA",
+   "link": "https://www.sec.gov/Archives/edgar/data/2166104/000216610426000001/",
+   "industry": "Other Technology",
+   "why": "Filed SEC Form D on 2026-12-30 (recent fundraising); offering $5,000,000, $1,420,000 sold so far; Corporation.",
+   "fileDate": "2026-12-30",
+   "accession": "0002166104-26-000001"
+  },
+  {
+   "source": "SEC Form D",
+   "company": "ShiftIQ Corp",
+   "yearFounded": "2023",
+   "teamSize": "",
+   "people": "Brian Paul Costello (Executive Officer/Director); Michael John Rojas (Executive Officer/Director); Robert Friedlander (Director)",
+   "location": "Santa Monica, CA",
+   "link": "https://www.sec.gov/Archives/edgar/data/2163223/000216322326000001/",
+   "industry": "Other Technology",
+   "why": "Filed SEC Form D on 2026-12-30 (recent fundraising); offering $6,069,995, $4,724,990 sold so far; Corporation.",
+   "fileDate": "2026-12-30",
+   "accession": "0002163223-26-000001"
   }
  ]
 }
