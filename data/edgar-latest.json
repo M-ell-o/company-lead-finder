@@ -1,8 +1,8 @@
 {
  "windowStart": "2026-12-29",
  "windowEnd": "2026-12-31",
- "totalFilings": 641,
- "summary": "Window 2026-12-29 to 2026-12-31: 641 Form D filings found; 144 looked like possible operating companies; 144 already processed in earlier runs (skipped); opened 0; 0 new passed filters; 68 rows in file.",
+ "totalFilings": 714,
+ "summary": "Window 2026-12-29 to 2026-12-31: 714 Form D filings found; 157 looked like possible operating companies; 144 already processed in earlier runs (skipped); opened 13; 4 new passed filters; 72 rows in file.",
  "rows": [
   {
    "source": "SEC Form D",
@@ -887,6 +887,58 @@
    "why": "Filed SEC Form D on 2026-12-30 (recent fundraising); offering $950,000, $950,000 sold so far; Corporation.",
    "fileDate": "2026-12-30",
    "accession": "0001062993-26-006708"
+  },
+  {
+   "source": "SEC Form D",
+   "company": "All Purpose AI Holdings, PBC",
+   "yearFounded": "2026",
+   "teamSize": "",
+   "people": "Andrew Schoen (Executive Officer/Director); Furong Huang (Director); John Dickerson (Director)",
+   "location": "Menlo Park, CA",
+   "link": "https://www.sec.gov/Archives/edgar/data/2172464/000217246426000001/",
+   "industry": "Other Technology",
+   "why": "Filed SEC Form D on 2026-12-31 (recent fundraising); offering $187,506,884, $181,978,899 sold so far; Corporation.",
+   "fileDate": "2026-12-31",
+   "accession": "0002172464-26-000001"
+  },
+  {
+   "source": "SEC Form D",
+   "company": "KnowData AI, Inc.",
+   "yearFounded": "2025",
+   "teamSize": "",
+   "people": "Norman Furlong (Executive Officer); Lynn Greenly (Executive Officer)",
+   "location": "Bellevue, WA",
+   "link": "https://www.sec.gov/Archives/edgar/data/2168908/000216890826000001/",
+   "industry": "Other Technology",
+   "why": "Filed SEC Form D on 2026-12-31 (recent fundraising); offering $1,000,000, $100,000 sold so far; Corporation.",
+   "fileDate": "2026-12-31",
+   "accession": "0002168908-26-000001"
+  },
+  {
+   "source": "SEC Form D",
+   "company": "Green Steel Environmental, Inc.",
+   "yearFounded": "2023",
+   "teamSize": "",
+   "people": "Jonathan Teaford (Executive Officer/Director); Jonathan Jonis (Executive Officer); James Umland (Director)",
+   "location": "Boulder, CO",
+   "link": "https://www.sec.gov/Archives/edgar/data/2083520/000208352026000003/",
+   "industry": "Environmental Services",
+   "why": "Filed SEC Form D on 2026-12-31 (recent fundraising); offering $3,000,000, $657,988 sold so far; Corporation.",
+   "fileDate": "2026-12-31",
+   "accession": "0002083520-26-000003"
+  },
+  {
+   "source": "SEC Form D",
+   "company": "VOISS Inc.",
+   "yearFounded": "2026",
+   "teamSize": "",
+   "people": "Paul Epp (Executive Officer/Director); Amber Rowland (Executive Officer/Director); Chris Rehkamp (Director)",
+   "location": "Lawrence, KS",
+   "link": "https://www.sec.gov/Archives/edgar/data/2172474/000114036126049914/",
+   "industry": "Other",
+   "why": "Filed SEC Form D on 2026-12-31 (recent fundraising); offering $750,000, $200,000 sold so far; Corporation.",
+   "fileDate": "2026-12-31",
+   "accession": "0001140361-26-049914"
   }
  ]
 }
